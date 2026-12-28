@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/icone.png" width="96" alt="Ícone do CoreMusic"></p>
 <h1 align="center">CoreMusic</h1>
-<p align="center">Sua biblioteca de música no celular, no tablet e no carro.</p>
+<p align="center">Sua biblioteca de música no celular, no dobrável, no tablet e no carro.</p>
 <p align="center">
   <a href="https://github.com/FarelosRabelos/CoreMusic/releases/tag/v1.11.0"><strong>Baixar para Android · 1.11.0</strong></a> ·
   <a href="docs/GUIA.md">Guia ilustrado</a> ·
@@ -8,12 +8,21 @@
 </p>
 
 <p align="center">
-  <img width="29%" src="docs/telas/biblioteca.webp" alt="Biblioteca com atalhos para artistas, favoritas e álbuns">
+  <img width="29%" src="docs/telas/artista.webp" alt="Página de artista com álbuns da coleção">
   <img width="29%" src="docs/telas/player.webp" alt="Player com capa e controle do CoreMix">
   <img width="29%" src="docs/telas/fila.webp" alt="Fila de reprodução com AutoMix">
 </p>
 
 O CoreMusic organiza as músicas do aparelho por artista, álbum e playlist. Você pode começar por uma favorita, montar a fila enquanto ouve e acompanhar a letra sincronizada quando disponível. Em telas grandes, a navegação passa para a lateral.
+
+## Dobráveis · da tela externa à interna
+
+No Galaxy Z Fold, a biblioteca se adapta ao espaço disponível. Com o aparelho fechado, os atalhos ficam acima do miniplayer e a navegação fica na base. Ao abrir, o menu passa para a lateral e os cartões se alargam para mostrar mais informações. Em tablets, o layout também aproveita a largura extra.
+
+<p align="center">
+  <img width="27%" src="docs/telas/biblioteca.webp" alt="Galaxy Z Fold fechado com navegação inferior">
+  <img width="57%" src="docs/telas/aberto.webp" alt="Galaxy Z Fold aberto com biblioteca em duas colunas e menu lateral">
+</p>
 
 ## Instale no Android
 

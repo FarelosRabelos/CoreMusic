@@ -2,6 +2,10 @@
 
 **Baixe CoreMusic-1.11.0.apk em Assets** e abra o arquivo no telefone ou tablet. O instalador é universal e inclui ARM de 32 e 64 bits e x86-64. Requer Android 7.0 ou superior.
 
+## Celulares dobráveis e tablets
+
+O CoreMusic adapta a biblioteca, o miniplayer e os controles à largura da tela. Em dobráveis como o Galaxy Z Fold, a navegação inferior da tela externa dá lugar ao menu lateral quando há espaço na tela interna.
+
 ## Novidades no carro
 
 - Acesse a biblioteca, favoritas, playlists e álbuns pelo Android Auto.
