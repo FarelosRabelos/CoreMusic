@@ -1,0 +1,10 @@
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/*.md
+!/docs/icone.png
+!/docs/telas/
+/docs/telas/*
+!/docs/telas/*.webp

@@ -1,2 +1,53 @@
-# CoreMusic
-Aplicativo local de musicas
+<p align="center"><img src="docs/icone.png" width="96" alt="Ícone do CoreMusic"></p>
+<h1 align="center">CoreMusic</h1>
+<p align="center">Sua biblioteca de música no celular, no tablet e no carro.</p>
+<p align="center">
+  <a href="https://github.com/FarelosRabelos/CoreMusic/releases/tag/v1.11.0"><strong>Baixar para Android · 1.11.0</strong></a> ·
+  <a href="docs/GUIA.md">Guia ilustrado</a> ·
+  <a href="docs/RELEASE.md">Notas da versão</a>
+</p>
+
+<p align="center">
+  <img width="29%" src="docs/telas/biblioteca.webp" alt="Biblioteca com atalhos para artistas, favoritas e álbuns">
+  <img width="29%" src="docs/telas/player.webp" alt="Player com capa e controle do CoreMix">
+  <img width="29%" src="docs/telas/fila.webp" alt="Fila de reprodução com AutoMix">
+</p>
+
+O CoreMusic organiza as músicas do aparelho por artista, álbum e playlist. Você pode começar por uma favorita, montar a fila enquanto ouve e acompanhar a letra sincronizada quando disponível. Em telas grandes, a navegação passa para a lateral.
+
+## Instale no Android
+
+1. Abra a [versão 1.11.0](https://github.com/FarelosRabelos/CoreMusic/releases/tag/v1.11.0) e escolha **CoreMusic-1.11.0.apk** em **Assets**. Os arquivos ZIP e TAR são do repositório.
+2. Abra o APK no celular ou tablet com Android 7.0 ou superior. Se solicitado, permita a instalação pelo navegador ou gerenciador de arquivos que você usou.
+3. Abra o CoreMusic e permita o acesso às músicas. Para acompanhar os downloads em segundo plano, habilite as notificações.
+
+Para atualizar, instale sobre a versão anterior assinada com a mesma chave. Se o Android informar conflito, preserve a instalação atual e confira a origem do APK antes de prosseguir.
+
+## Música local e pela internet
+
+Além de tocar arquivos do aparelho, o CoreMusic permite buscar e reproduzir faixas e clipes online e **baixar músicas e playlists da internet** por links compatíveis. O CoreDownload usa yt-dlp por meio do youtubedl-android e FFmpeg para processamento de mídia. Você pode escolher a pasta, acompanhar o progresso em segundo plano e ouvir os arquivos salvos offline. A compatibilidade varia conforme o serviço.
+
+## Explore o aplicativo
+
+| Recurso | O que você pode fazer |
+| --- | --- |
+| CoreMix e AutoMix | Combinar faixas com crossfade, sincronização de batidas e Vocal Bridge quando a análise permite. |
+| CoreSense | Encontrar sugestões com base nas músicas que ouve e favorita. |
+| Música e Clipe | Alternar entre áudio e vídeo quando houver um clipe disponível. |
+| CoreTag | Conferir título, artista, álbum e capa antes de salvar no catálogo ou no arquivo. |
+| CoreDownload | Escolher formato e destino, acompanhar a fila e extrair áudio de vídeos locais. |
+| CoreMusic Connect e CoreSync | Transferir entre aparelhos e exportar ou importar dados. |
+| Android Auto | Navegar pela biblioteca, usar a busca por voz e controlar a mesma fila do celular. |
+
+<p align="center">
+  <img src="docs/telas/busca.webp" width="46%" alt="Busca em tela ampla com filtros e miniplayer">
+  <img src="docs/telas/clipe.webp" width="46%" alt="Clipe em tela ampla com seletor de qualidade">
+</p>
+
+A coleção mostrada nas capturas é ilustrativa. O APK não inclui essas músicas. Consultas online, vídeos e downloads dependem da conexão e da disponibilidade da fonte. Use mídias que você tem autorização para acessar e salvar.
+
+[Configurar o player, corrigir metadados e usar o Android Auto](docs/GUIA.md)
+
+## Sobre o repositório
+
+Este é o canal de documentação e distribuição do CoreMusic para Android. O código-fonte do aplicativo e a implementação do CoreMix permanecem privados. Os componentes de terceiros mantêm suas próprias licenças. Consulte **Configurações → Sobre** no aplicativo e os projetos [yt-dlp](https://github.com/yt-dlp/yt-dlp), [youtubedl-android](https://github.com/JunkFood02/youtubedl-android) e [FFmpeg](https://ffmpeg.org/).
