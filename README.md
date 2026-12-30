@@ -2,7 +2,7 @@
 <h1 align="center">CoreMusic</h1>
 <p align="center">Sua biblioteca de música no celular, no dobrável, no tablet e no carro.</p>
 <p align="center">
-  <a href="https://github.com/FarelosRabelos/CoreMusic/releases/tag/v1.11.0"><strong>Baixar para Android · 1.11.0</strong></a> ·
+  <a href="https://github.com/FarelosRabelos/CoreMusic/releases/tag/v1.12.0"><strong>Baixar para Android · 1.12.0</strong></a> ·
   <a href="docs/GUIA.md">Guia ilustrado</a> ·
   <a href="docs/RELEASE.md">Notas da versão</a>
 </p>
@@ -26,23 +26,23 @@ No Galaxy Z Fold, a biblioteca se adapta ao espaço disponível. Com o aparelho 
 
 ## Qual APK escolher?
 
-Instale apenas um arquivo. Todos são da versão 1.11.0, build 20, com a mesma assinatura. Se não souber a arquitetura do aparelho, escolha **Universal**.
+Instale apenas um arquivo. Todos são da versão 1.12.0, build 21, com a mesma assinatura. Se não souber a arquitetura do aparelho, escolha **Universal**.
 
 | Download | Tamanho | Indicado para |
 | --- | ---: | --- |
-| [Universal](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.11.0/CoreMusic-1.11.0.apk) | 235.6 MiB | Android com ARM de 32 ou 64 bits ou x86-64 |
-| [ARM64 · arm64-v8a](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.11.0/CoreMusic-1.11.0-arm64-v8a.apk) | 105.5 MiB | Celulares e tablets ARM de 64 bits, incluindo Galaxy Z Fold6 e Tab S10 |
-| [ARM · armeabi-v7a](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.11.0/CoreMusic-1.11.0-armeabi-v7a.apk) | 97.9 MiB | Aparelhos com Android ARM de 32 bits |
-| [x86-64](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.11.0/CoreMusic-1.11.0-x86_64.apk) | 110.3 MiB | Emuladores e dispositivos Android x86 de 64 bits |
+| [Universal](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.12.0/CoreMusic-1.12.0.apk) | 237.4 MiB | Android com ARM de 32 ou 64 bits ou x86-64 |
+| [ARM64 · arm64-v8a](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.12.0/CoreMusic-1.12.0-arm64-v8a.apk) | 107.2 MiB | Celulares e tablets ARM de 64 bits, incluindo Galaxy Z Fold6 e Tab S10 |
+| [ARM · armeabi-v7a](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.12.0/CoreMusic-1.12.0-armeabi-v7a.apk) | 99.7 MiB | Aparelhos com Android ARM de 32 bits |
+| [x86-64](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.12.0/CoreMusic-1.12.0-x86_64.apk) | 112.0 MiB | Emuladores e dispositivos Android x86 de 64 bits |
 
 
-[Verificar a integridade dos quatro APKs com SHA-256](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.11.0/SHA256SUMS.txt)
+[Verificar a integridade dos quatro APKs com SHA-256](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.12.0/SHA256SUMS.txt)
 
 Esta distribuição é para Android. Não há IPA de distribuição para iPhone ou iPad nesta versão.
 
 ## Instale no Android
 
-1. Baixe o APK escolhido na tabela ou em **Assets** na [página da versão](https://github.com/FarelosRabelos/CoreMusic/releases/tag/v1.11.0). Os arquivos ZIP e TAR são do repositório.
+1. Baixe o APK escolhido na tabela ou em **Assets** na [página da versão](https://github.com/FarelosRabelos/CoreMusic/releases/tag/v1.12.0). Os arquivos ZIP e TAR são do repositório.
 2. Abra o APK no celular ou tablet com Android 7.0 ou superior. Se solicitado, permita a instalação pelo navegador ou gerenciador de arquivos que você usou.
 3. Abra o CoreMusic e permita o acesso às músicas. Para acompanhar os downloads em segundo plano, habilite as notificações.
 
@@ -62,6 +62,8 @@ Além de tocar arquivos do aparelho, o CoreMusic permite buscar e reproduzir fai
 | CoreTag | Conferir título, artista, álbum e capa antes de salvar no catálogo ou no arquivo. |
 | CoreDownload | Escolher formato e destino, acompanhar a fila e extrair áudio de vídeos locais. |
 | CoreMusic Connect e CoreSync | Transferir entre aparelhos e exportar ou importar dados. |
+| Ícones temáticos | Escolher entre 8 cores de ícone do aplicativo em **Configurações → Aparência**. |
+| Atualizações OTA | Verificar novas versões no GitHub Releases com seleção automática de arquitetura e validação SHA-256. |
 | Android Auto | Navegar pela biblioteca, usar a busca por voz e controlar a mesma fila do celular. |
 
 <p align="center">
