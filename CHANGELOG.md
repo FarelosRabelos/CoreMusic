@@ -2,6 +2,18 @@
 
 Todas as mudanças relevantes publicadas no CoreMusic para Android.
 
+## [1.14.1] · Build 24 — 2026-12-31
+
+### Streaming muito mais rápido e pré-carregamento das próximas 5 faixas
+- **Pré-buffer real de áudio em disco (LRU)**: as próximas **5 faixas online** da fila (e do CoreRadio) agora têm o áudio completo pré-carregado em segundo plano em `cacheDir/stream_prebuffer` (limite automático de 100 MB / 14 faixas), permitindo troca de música quase instantânea (~15 ms) mesmo no 4G/5G.
+- **Fila ordenada de pré-carregamento (+1 → +5)**: resolução de URLs em paralelo e download do áudio sequencial 1 por vez na ordem da fila para não disputar banda com a faixa atual, descartando automaticamente pré-carregamentos antigos ao trocar de fila, álbum ou rádio.
+- **Resolução online acelerada**: novo cliente rápido `ANDROID_VR` com memorização do cliente que respondeu melhor, pool dedicado de pré-aquecimento sem travar a música clicada, caminho rápido só-áudio no fallback (`yt-dlp` sem probes desnecessários de vídeo) e conexões HTTP persistentes (*keep-alive*) na busca, catálogo e CoreRadio.
+- **Tela Início instantânea (*stale-while-revalidate*)**: *Publicações recentes*, *Álbuns para explorar* e *Para você* abrem imediatamente do cache em disco e atualizam em segundo plano sem apagar a tela.
+- **Pré-carregamento de capas e telas**: capas das próximas 5 faixas pré-carregadas em memória, além de pré-aquecimento antecipado ao abrir Álbuns, Artistas, Início e resultados da Busca.
+- **Controle de cache em Configurações**: visualização do tamanho ocupado e botão **Limpar** para o *Cache de áudio pré-carregado* em **Configurações → Dados e rede**.
+
+---
+
 ## [1.14.0] · Build 23 — 2026-12-31
 
 ### CoreRadio 2.0 (Híbrida: Por Estilo + Local + Online + Infinita)
