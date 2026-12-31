@@ -2,6 +2,21 @@
 
 Todas as mudanças relevantes publicadas no CoreMusic para Android.
 
+## [1.14.0] · Build 23 — 2026-12-31
+
+### CoreRadio 2.0 (Híbrida: Por Estilo + Local + Online + Infinita)
+- **Estante CoreRadio na Home**: escolha um estilo pronto (combinado aos gêneros da sua biblioteca) ou digite qualquer vibe em *Outro estilo…* para tocar na hora.
+- **Mistura inteligente de baixadas + descobertas online**: combina músicas da sua biblioteca do mesmo estilo com faixas relacionadas online de artistas novos (tocando arquivos locais diretamente do aparelho quando disponíveis).
+- **Busca online com rádio relacionada**: tocar em uma música pesquisada (mesmo se já estiver baixada) inicia a faixa imediatamente e monta a sequência com músicas diferentes e relacionadas — filtrando covers, remixes e versões ao vivo com o mesmo título e evitando repetir o mesmo artista em sequência.
+- **Rádio infinita**: reabastecimento automático em lote atômico sempre que restarem poucas faixas na fila, com fallback contínuo no modo offline.
+
+### Visual sem barras sólidas em todo o app
+- **Fim das barras sólidas no topo e embaixo**: páginas de *Artista*, *Álbuns* (locais e online), *Coleções* e *Mixes* agora usam `AppBar` transparente com botões flutuantes simétricos, degradê suave ao rolar e `extendBody: true` para o miniplayer flutuar limpo sobre o conteúdo e o fundo desfocado.
+- **`AppBarTheme` global sem tint ao rolar** (`scrolledUnderElevation: 0`) em todo o aplicativo.
+- **Todas as subpáginas de Configurações** centralizadas em `maxWidth: 720` para dobráveis e tablets.
+
+---
+
 ## [1.13.0] · Build 22 — 2026-12-31
 
 ### Visual e experiência nas páginas de Álbuns e Artistas

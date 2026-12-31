@@ -54,4 +54,4 @@ Com o carro estacionado, abra o CoreMusic no telefone e confirme que uma faixa l
 - Se o app estiver ausente, confira a personalização do inicializador no Android Auto. A instalação por APK pode limitar a exibição do app na central.
 - Se uma faixa remota desaparecer, reconecte o Bridge no telefone e reabra a biblioteca.
 
-A integração da versão 1.13.0 ainda precisa de validação em uma central física.
+A integração da versão 1.14.0 ainda precisa de validação em uma central física.
