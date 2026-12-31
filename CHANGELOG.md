@@ -2,6 +2,21 @@
 
 Todas as mudanças relevantes publicadas no CoreMusic para Android.
 
+## [1.14.2] · Build 25 — 2026-12-31
+
+### Correções críticas de velocidade (Rádio, Próxima faixa e Clipes)
+- **Resolução instantânea (~280 ms)**: removido o cliente `ANDROID_VR` (que retornava HTTP 403 em streams abertos), priorizando **`ANDROID` → `IOS`** com preferência para **Opus/WebM** (evitando bloqueios 403 do `itag 140` em redes móveis) e fallback automático para o codec alternativo na mesma resposta.
+- **Fim dos travamentos de 12–20 s no pré-carregamento**: prioridade absoluta de CPU/rede para a música ou clipe clicado em primeiro plano (`activeForegroundResolves`) e limite de 1 processo `yt-dlp` em segundo plano (`bgYtDlpSemaphore`), impedindo competição com o player.
+- **CoreRadio instantânea por estilo**: se houver músicas baixadas do estilo, a estação começa a tocar na hora (~0 ms) enquanto expande o catálogo online em segundo plano; sem músicas locais, faz apenas 1 busca rápida e já inicia a reprodução.
+- **Clipes sem buffer duplo**: ao abrir um clipe diretamente, o `just_audio` não faz mais pré-buffer redundante de áudio antes de abrir o player de vídeo, e a busca de clipe pareado ganhou timeout de `1,8 s`.
+- **Cache de catálogo ampliado**: capacidade em memória elevada de `24` para `80` entradas para navegação instantânea entre buscas, álbuns e rádios.
+
+### Animações nativas de movimento (`CoreMotion`) e visual contínuo
+- **Animações de sintonia e carregamento no player**: novo sistema `CoreMotion` (`CoreRadio`, `CoreWave` com atraso anti-piscada de 145 ms, `CorePlaying` com equalizador vivo na faixa ativa e pausa automática de tickers fora da tela / *reduced motion*) + indicador suave de buffer no botão Play/Pause.
+- **Carrosséis contínuos de ponta a ponta (*edge-to-edge*)**: removido o recorte lateral ("moldura preta") nas abas **Início** e **Biblioteca** (*Adicionadas recentemente*, *CoreSense*, *CoreRadio*, *Álbuns para explorar*, *Meus artistas* e *Álbuns da coleção*).
+
+---
+
 ## [1.14.1] · Build 24 — 2026-12-31
 
 ### Streaming muito mais rápido e pré-carregamento das próximas 5 faixas
