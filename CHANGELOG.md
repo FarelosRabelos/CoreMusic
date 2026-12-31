@@ -2,6 +2,19 @@
 
 Todas as mudanças relevantes publicadas no CoreMusic para Android.
 
+## [1.14.3] · Build 26 — 2026-12-31
+
+### Player de Clipes, Busca e Descoberta refinados
+- **Minimizar clipe continua tocando**: ao minimizar o player em tela cheia durante um clipe, o áudio continua tocando do mesmo segundo no miniplayer (inclusive se minimizado durante o carregamento), e tocar no miniplayer reabre direto em modo Clipe.
+- **Modo Clipe / Música persistente**: assistindo em Clipe, as próximas faixas da fila/rádio continuam abrindo como Clipe automaticamente até você alternar de volta para Música.
+- **Tela cheia automática em paisagem e retorno ao retrato**: girar para paisagem entra direto em tela cheia (inclusive em dobráveis) e voltar para retrato sai da tela cheia automaticamente.
+- **Seletor de qualidade de vídeo corrigido**: abre consistentemente em retrato e paisagem/tela cheia com rolagem segura e indicador visual.
+- **Busca com fila inteligente**: pesquisar e tocar qualquer música ou clipe inicia a reprodução imediatamente e organiza sugestões relacionadas diferentes em seguida.
+- **Teclado estável nos campos de busca**: corrigido o fechamento inesperado do teclado na aba *Buscar*, no *CoreTag* e no *Editor de Playlists*.
+- ***Publicações recentes* e *Álbuns para explorar* limpos**: bloqueados vídeos longos de spam/compilação (`TOP 100`, 1 hora) e álbuns genéricos (*Músicas para Lojas e Shopping*), priorizando músicas e lançamentos reais do catálogo.
+
+---
+
 ## [1.14.2] · Build 25 — 2026-12-31
 
 ### Correções críticas de velocidade (Rádio, Próxima faixa e Clipes)
