@@ -2,6 +2,18 @@
 
 Todas as mudanças relevantes publicadas no CoreMusic para Android.
 
+## [1.14.4] · Build 27 — 2027-01-01
+
+- **Android Auto**: controles de faixa anterior/próxima corrigidos, catálogo acessível sem abrir o app no celular (*Músicas*, *CoreRadio*, *Favoritas*, *Playlists*, *Álbuns* e *Artistas*), capas nos itens e fila real sincronizada.
+- **Reprodução em segundo plano**: avanço automático entre faixas online, reabastecimento da CoreRadio e recuperação de conexão funcionam com a tela bloqueada, sem repetições involuntárias.
+- **CoreRadio**: recomendações ordenadas por afinidade musical real, sem misturar estilos incompatíveis e mantendo a identidade da estação.
+- **Fila híbrida**: *Tocar a seguir* e *Adicionar à fila* funcionam entre músicas baixadas e online, inclusive na CoreRadio.
+- **Downloads de álbuns online**: atualização imediata do ícone de baixado e preservação automática de título, artista, álbum, ano, número da faixa e capa quadrada oficial.
+- **Letras sincronizadas**: destaque progressivo palavra por palavra, quebras de linha estáveis e suporte nas legendas dos clipes.
+- **Interface**: contraste automático no botão de favoritar ao deslizar faixas em temas claros.
+
+---
+
 ## [1.14.3] · Build 26 — 2026-12-31
 
 ### Player de Clipes, Busca e Descoberta refinados
