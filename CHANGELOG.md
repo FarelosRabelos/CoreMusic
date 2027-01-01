@@ -1,6 +1,14 @@
 # Changelog · CoreMusic
 
-Todas as mudanças relevantes publicadas no CoreMusic para Android.
+Todas as mudanças relevantes publicadas no CoreMusic.
+
+## [1.14.5] · Build 28 — 2027-01-01
+
+- **Capas oficiais nas músicas online**: faixas reproduzidas do catálogo online, busca e CoreRadio agora exibem a capa oficial em alta resolução do álbum em vez de capas genéricas ou miniaturas de vídeo.
+- **Conexão em rede local muito mais estável (Android ↔ Mac)**: servidor de rede local no Android atualizado com suporte a Android 14–16, maior concorrência (24 conexões), suporte a requisições `HEAD`, `MulticastLock` para descoberta rápida no Wi-Fi e sincronização unificada dentro de um único player no Mac.
+- **CoreMusic para macOS renovado**: visual nativo com barra lateral translúcida, cápsula de player flutuante com barra clicável e controle de volume, streaming online e CoreRadio nativos, atalhos globais de teclado (`Espaço`, `⌘→/←`, `⌘↑/↓`, `⌘F`), drag-and-drop de pastas do Finder, busca inline nos álbuns, CoreAudio em Sinal de Áudio e importação USB aprimorada (ADB + MTP).
+
+---
 
 ## [1.14.4] · Build 27 — 2027-01-01
 

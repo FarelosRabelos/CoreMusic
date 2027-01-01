@@ -2,7 +2,7 @@
 <h1 align="center">CoreMusic</h1>
 <p align="center">Sua biblioteca de música no celular, no dobrável, no tablet e no carro.</p>
 <p align="center">
-  <a href="https://github.com/FarelosRabelos/CoreMusic/releases/tag/v1.14.4"><strong>Baixar para Android · 1.14.4</strong></a> ·
+  <a href="https://github.com/FarelosRabelos/CoreMusic/releases/tag/v1.14.5"><strong>Baixar · 1.14.5</strong></a> ·
   <a href="docs/GUIA.md">Guia ilustrado</a> ·
   <a href="docs/RELEASE.md">Notas da versão</a> ·
   <a href="CHANGELOG.md">Changelog</a>
@@ -27,20 +27,21 @@ No Galaxy Z Fold, a biblioteca se adapta ao espaço disponível. Com o aparelho 
 
 ## Qual APK escolher?
 
-Instale apenas um arquivo. Todos são da versão 1.14.4, build 27, com a mesma assinatura. Se não souber a arquitetura do aparelho, escolha **Universal**.
+Instale apenas um arquivo. Todos são da versão 1.14.5, build 28, com a mesma assinatura. Se não souber a arquitetura do aparelho, escolha **Universal**.
 
 | Download | Tamanho | Indicado para |
 | --- | ---: | --- |
-| [Universal](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.14.4/CoreMusic-1.14.4.apk) | 236.5 MiB | Android com ARM de 32 ou 64 bits ou x86-64 |
-| [ARM64 · arm64-v8a](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.14.4/CoreMusic-1.14.4-arm64-v8a.apk) | 105.9 MiB | Celulares e tablets ARM de 64 bits, incluindo Galaxy Z Fold6 e Tab S10 |
-| [ARM · armeabi-v7a](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.14.4/CoreMusic-1.14.4-armeabi-v7a.apk) | 98.4 MiB | Aparelhos com Android ARM de 32 bits |
-| [x86-64](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.14.4/CoreMusic-1.14.4-x86_64.apk) | 110.7 MiB | Emuladores e dispositivos Android x86 de 64 bits |
+| [Universal](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.14.5/CoreMusic-1.14.5.apk) | 236.4 MiB | Android com ARM de 32 ou 64 bits ou x86-64 |
+| [ARM64 · arm64-v8a](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.14.5/CoreMusic-1.14.5-arm64-v8a.apk) | 105.9 MiB | Celulares e tablets ARM de 64 bits, incluindo Galaxy Z Fold6 e Tab S10 |
+| [ARM · armeabi-v7a](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.14.5/CoreMusic-1.14.5-armeabi-v7a.apk) | 98.4 MiB | Aparelhos com Android ARM de 32 bits |
+| [x86-64](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.14.5/CoreMusic-1.14.5-x86_64.apk) | 110.7 MiB | Emuladores e dispositivos Android x86 de 64 bits |
+| [macOS · Apple Silicon](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.14.5/CoreMusic-1.14.5-macOS-arm64.zip) | 14.2 MiB | Mac com Apple Silicon (macOS 12 ou superior) |
 
-[Verificar integridade com SHA-256](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.14.4/SHA256SUMS.txt) · Compatível com **Android 7.0 ou superior**.
+[Verificar integridade com SHA-256](https://github.com/FarelosRabelos/CoreMusic/releases/download/v1.14.5/SHA256SUMS.txt) · Compatível com **Android 7.0+** e **macOS 12+ (Apple Silicon)**.
 
 ## Instale no Android
 
-1. Baixe o APK escolhido na tabela ou em **Assets** na [página da versão](https://github.com/FarelosRabelos/CoreMusic/releases/tag/v1.14.4). Os arquivos ZIP e TAR são do repositório.
+1. Baixe o APK escolhido na tabela ou em **Assets** na [página da versão](https://github.com/FarelosRabelos/CoreMusic/releases/tag/v1.14.5). Os arquivos ZIP e TAR são do repositório.
 2. Abra o APK no celular ou tablet com Android 7.0 ou superior. Se solicitado, permita a instalação pelo navegador ou gerenciador de arquivos que você usou.
 3. Abra o CoreMusic e permita o acesso às músicas. Para acompanhar os downloads em segundo plano, habilite as notificações.
 
